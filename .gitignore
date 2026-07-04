@@ -1,0 +1,18 @@
+# --- Private / real student data — NEVER commit ---
+# (empty TEMPLATE_* files and the public university lists are intentionally kept)
+data/Students/*.xls
+data/Students/*.xlsx
+!data/Students/TEMPLATE_*
+data/Pairs/*.xlsx
+!data/Pairs/TEMPLATE_*
+data/dataset*.xls
+data/pairs.xlsx
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Local backups ---
+_PRIVATE_DATA_BACKUP/
