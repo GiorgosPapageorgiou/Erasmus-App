@@ -4,6 +4,9 @@ Assigns Erasmus students to partner universities — optimally, and in seconds.
 
 Built for a university Erasmus office that was doing this by hand in spreadsheets. Used to produce a real assignment round.
 
+> **Status — delivered, not maintained.**
+> Built over three months, March to June 2024, then handed over to the Erasmus office. The code here is the version as delivered; I no longer maintain it.
+
 ---
 
 ## The problem
@@ -34,7 +37,7 @@ Same students, same universities, same number of spots:
 | Priority (greedy — mirrors the manual process) | 81.30 |
 | **ILP (exact optimisation)** | **91.52** |
 
-**+12.6% more student satisfaction** — no extra spots, no extra budget. Purely from solving the problem properly instead of one student at a time.
+**+10.2% more student satisfaction** — no extra spots, no extra budget. Purely from solving the problem properly instead of one student at a time.
 
 That gap is the whole point of the project: the greedy approach makes each individual choice look good while quietly making the cohort worse off.
 
