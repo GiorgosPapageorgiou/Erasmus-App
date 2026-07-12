@@ -37,7 +37,7 @@ Same students, same universities, same number of spots:
 | Priority (greedy — mirrors the manual process) | 81.30 |
 | **ILP (exact optimisation)** | **91.52** |
 
-**+10.2% more student satisfaction** — no extra spots, no extra budget. Purely from solving the problem properly instead of one student at a time.
+**81.30 → 91.52 on the satisfaction score — a 12.6% improvement.** No extra spots, no extra budget. Purely from solving the problem properly instead of one student at a time.
 
 That gap is the whole point of the project: the greedy approach makes each individual choice look good while quietly making the cohort worse off.
 
